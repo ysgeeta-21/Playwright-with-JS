@@ -107,3 +107,18 @@ console.log("Tyoe of User name is:",typeof(userName));
 
 console.log("User Email is: ",userEmail);
 console.log("Tyoe of User Email is:",typeof(userEmail));
+
+/*
+1.	What is the difference between undefined and null?
+Undefined is generally no value is assigned; null is intentional absence of value.
+
+2.	What does typeof userName return?
+Undefined
+
+3.	What does typeof userEmail return?
+Object
+
+4.	Why is typeof null considered unusual in JavaScript?
+“null” is primitive data type, but typeof null returns “object” because of historical legacy behaviour.
+typeof null returns “object” because of historical bug in JavaScript’s original implementation. Although null is primitive value, this behaviour was retained for backword compatibility, so it is now considered a legacy behaviour of language.
+*/
